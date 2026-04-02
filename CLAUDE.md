@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Development
+
+- **Java:** 17
+- **Build:** Maven — `mvn package -q` produces a fat JAR via `maven-shade-plugin` 3.5.1
+- **Tests:** No tests configured yet. If added, use JUnit 5 (`junit-jupiter`) — add the dependency to `pom.xml` with `scope=test`
+- **Key dependencies:** MCP SDK `io.modelcontextprotocol.sdk:mcp:0.17.2`, Jackson `jackson-databind:2.16.1`
+
 ## Commands
 
 ```bash
@@ -14,6 +21,10 @@ java -jar target/mini-agent-1.0-SNAPSHOT.jar
 ```
 
 No test or lint commands are configured.
+
+## Git Workflow
+
+After making changes, commit and push using the `/commit` skill. Commit messages follow conventional commits and explain *why*, not just *what*.
 
 ## Architecture
 
